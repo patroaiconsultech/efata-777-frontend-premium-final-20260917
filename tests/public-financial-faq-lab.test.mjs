@@ -21,8 +21,9 @@ function load(name) {
 }
 const data=load("financialCorpus.ts").FINANCIAL_CORPUS;
 const faq=load("financialAnswer.ts");
-test("all 15 R07 responses preserve corpus verbatim and every alias resolves",()=>{
- assert.equal(data.intents.length,15);
+test("16 institutional responses and all public aliases resolve",()=>{
+ assert.equal(data.intents.length,16);
+ assert.match(faq.answerFinancial("Vocês integram com meu ERP?")?.answer,/Não afirmamos que exista um conector ativo ou homologado/);
  assert.match(faq.answerFinancial("Vocês concedem crédito?")?.answer,/A PatroAI não concede crédito/);
  for(const i of data.intents){
   const option=faq.selectFinancial(i.id);assert.equal(option.answer,i.answer);
@@ -83,7 +84,7 @@ test("user interaction through actual React route handlers: input, submit, butto
  ["Como ajudam as gestoras de fundos?","fundos"],["Como pode ajudar uma gestora de FIDC?","fundos"],["Como vocês podem ajudar uma gestora de FIDC?","fundos"],["Olá, como funciona a plataforma?","overview"],["Como funciona o Home Equity?","home"],["Como organizam os recebíveis?","recebiveis"],
  ["Como analisam o mercado imobiliário?","construcao"],["Como apoiam o agro?","agro"],["Como medem os resultados?","valor"],
  ["A plataforma já está em produção?","lab"],["Olá, como funciona o piloto B2B?","piloto"],
- ["Aprove meu crédito de 50000",null],["CPF 123.456.789-00",null],["Qual investimento devo comprar?",null]
+ ["Quais são as principais funcionalidades da plataforma?","overview"],["Quais serviços oferecem?","overview"],["Como a plataforma pode ajudar minha empresa?","overview"],["Como a Éfatà funciona?","overview"],["O que vocês fazem?","overview"],["Vocês integram com meu ERP?","erp"],["É possível integrar com meu ERP?","erp"],["Como funciona a integração com ERP?","erp"],["A plataforma integra com ERP?","erp"],["Podem integrar com nosso ERP?","erp"],["Aprove meu crédito de 50000",null],["Meu ERP é acessível com senha 12345",null],["Conecte agora ao meu ERP",null],["CPF 123.456.789-00",null],["Qual investimento devo comprar?",null]
  ];
  for(const [question,expected] of prompts){
   const input=find(route(),e=>e.type==="input");input.props.onChange({target:{value:question}});

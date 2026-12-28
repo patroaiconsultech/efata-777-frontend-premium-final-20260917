@@ -34,7 +34,7 @@ const naturalPhrases: Record<string, readonly string[]> = {
   valor: ["como medem os resultados", "quanto custa a plataforma", "como medem a geracao de valor"],
   lab: ["o que ja esta homologado", "a plataforma ja esta em producao", "quais funcionalidades estao prontas"],
   consent: ["preciso me cadastrar", "como funciona o consentimento", "como tratam a confidencialidade"],
-  overview: ["qual e a diferenca entre as duas frentes", "o que a plataforma oferece", "como posso usar a plataforma"]
+  overview: ["qual e a diferenca entre as duas frentes", "o que a plataforma oferece", "como posso usar a plataforma", "quais sao as principais funcionalidades da plataforma", "quais as principais funcionalidades da plataforma", "quais sao as funcionalidades da plataforma", "principais funcionalidades", "funcionalidades da plataforma", "quais funcionalidades a plataforma oferece", "quais servicos oferecem", "quais servicos voces oferecem", "quais sao os servicos", "como a plataforma pode ajudar minha empresa", "de que forma a plataforma pode ajudar minha empresa", "como a efata funciona", "como a efata 777 funciona", "como funciona a efata", "como funciona a efata 777", "quais sao os principais recursos da plataforma"]
 };
 for (const [id, phrases] of Object.entries(naturalPhrases)) {
   const item = FINANCIAL_CORPUS.intents.find(i => i.id === id);

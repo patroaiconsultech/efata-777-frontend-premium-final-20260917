@@ -1,7 +1,7 @@
-/* Approved R07 public institutional corpus; no private agent identity or customer data. */
+/* Approved R07 public institutional corpus + R08.2 editorial ERP clarification; no private agent identity or customer data. */
 export const FINANCIAL_CORPUS = {
   "schema": "patroai.efata.financial-faq.v1",
-  "revision": "R07-DEMO",
+  "revision": "R07-DEMO+R08.2",
   "status": "PUBLIC_DEMONSTRATION",
   "language": "pt-BR",
   "purpose": "FAQ institucional pública de demonstração; sem dados pessoais ou transações.",
@@ -239,6 +239,29 @@ export const FINANCIAL_CORPUS = {
       ],
       "answer": "O desenho prevê termos versionados, aceite explícito, controle de acesso e trilha de auditoria. A demonstração pública não recolhe dados nem estabelece um acordo de confidencialidade formal. Um piloto com informações reais exige instrumento apropriado, identificação, registro de aceite e autorização da instituição.",
       "source_section": "assistente-financeiro"
+    },
+    {
+      "id": "erp",
+      "question": "Vocês integram com meu ERP?",
+      "aliases": [
+        "erp",
+        "voces integram com meu erp",
+        "voces integram com o meu erp",
+        "como funciona a integracao com erp",
+        "como funciona a integracao com meu erp",
+        "e possivel integrar com meu erp",
+        "e possivel integrar com o erp",
+        "a plataforma integra com erp",
+        "a plataforma integra com meu erp",
+        "o sistema integra com meu erp",
+        "voces tem integracao com erp",
+        "voces tem integracao com meu erp",
+        "conseguem integrar com nosso erp",
+        "podem integrar com nosso erp",
+        "como integrar com meu sistema"
+      ],
+      "answer": "Podemos avaliar a integração da Éfatà 777 com o ERP da sua empresa em um piloto B2B. O primeiro passo é conhecer as APIs e interfaces disponíveis, delimitar o escopo e verificar requisitos de segurança, permissões, proteção de dados e homologação em ambiente controlado. Não afirmamos que exista um conector ativo ou homologado para o seu ERP. Não informe credenciais ou dados de clientes nesta demonstração; a integração exige autorização da instituição e validação técnica específica.",
+      "source_section": "b2b · orientação editorial R08.2 (base R07)"
     }
   ]
 } as const;
