@@ -367,6 +367,7 @@ export const premiumMarkup = String.raw`
           <a href="#metodo" data-i18n="nav.method">Método</a>
           <a href="#carreiras" data-i18n="nav.careers">Carreiras</a>
           <a href="#cocriador" data-i18n="nav.cocreator">Co-Criador</a>
+          <a href="https://patroai-fintech-demonstracao.danielgraebin.chatgpt.site/?v=R07" target="_blank" rel="noopener noreferrer">Financial Intelligence</a>
           <a href="#contato" data-i18n="nav.contact">Contato</a>
         </div>
         <div class="nav-actions">
@@ -403,6 +404,7 @@ export const premiumMarkup = String.raw`
               <div class="hero-actions">
                 <a class="button primary" href="#ecossistema" data-i18n="hero.primary">Explorar possibilidades</a>
                 <a class="button secondary" href="#patroai" data-i18n="hero.secondary">Conhecer o ecossistema</a>
+                <a class="button secondary" href="https://patroai-fintech-demonstracao.danielgraebin.chatgpt.site/?v=R07" target="_blank" rel="noopener noreferrer">Conhecer Financial Intelligence</a>
                 <span id="publicSalesLandingSlot" class="efata-sales-slot"></span>
                 <span id="pwaInstallSlot" class="pwa-install-slot"></span>
               </div>
