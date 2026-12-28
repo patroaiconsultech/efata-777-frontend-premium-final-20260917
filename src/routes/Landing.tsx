@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import PwaInstallButton from "../components/PwaInstallButton";
 import { V37Immersive } from "../landing/V37Immersive";
 import { premiumMarkup } from "../landing/premiumMarkup";
@@ -76,6 +76,11 @@ export default function Landing() {
       {salesSlot
         ? createPortal(
             <span className="efata-sales-slot__content">
+              {import.meta.env.VITE_PUBLIC_FINANCIAL_FAQ_LAB_ENABLED === "true" ? (
+                <Link className="button secondary" to="/financial-intelligence">
+                  Assistente financeiro
+                </Link>
+              ) : null}
               <button
                 className="button secondary"
                 type="button"

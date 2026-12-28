@@ -8,6 +8,7 @@ import {
 } from "react-router-dom";
 
 import Landing from "./routes/Landing";
+import PublicFinancialFAQ from "./features/public-financial/PublicFinancialFAQ";
 import AppConsole from "./routes/AppConsole";
 import AccessPortal from "./routes/AccessPortal";
 import AdminAccessGate from "./routes/AdminAccessGate";
@@ -34,6 +35,9 @@ export default function App() {
       <PwaUpdateBanner />
       <Routes>
         <Route path="/" element={<Landing />} />
+        {import.meta.env.VITE_PUBLIC_FINANCIAL_FAQ_LAB_ENABLED === "true" ? (
+          <Route path="/financial-intelligence" element={<PublicFinancialFAQ />} />
+        ) : null}
         <Route path="/access" element={<AccessPortal />} />
         <Route path="/talentos/candidatura" element={<TalentApplication />} />
         <Route path="/app" element={<AppEntry />} />

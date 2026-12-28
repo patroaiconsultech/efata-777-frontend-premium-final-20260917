@@ -1,0 +1,6 @@
+.financial-faq{max-width:1040px;margin:0 auto;padding:clamp(18px,4vw,44px);color:#16343f;background:#fbfbf7;min-height:100vh;line-height:1.6}
+.financial-faq a{color:#79551e}.financial-faq__eyebrow{font-weight:800;color:#79551e;letter-spacing:.08em}.financial-faq h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12}
+.financial-faq__chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.financial-faq button{font:inherit;background:#eceee9;color:#16343f;border:1px solid #a1b6b6;border-radius:10px;padding:12px;cursor:pointer;text-align:left}.financial-faq button:focus-visible,.financial-faq input:focus-visible{outline:3px solid #79551e;outline-offset:2px}
+.financial-faq__form{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:30px 0}.financial-faq__form label,.financial-faq__form p{width:100%;margin:0}.financial-faq__form input{flex:1;min-width:180px;font:inherit;padding:12px;border:1px solid #a1b6b6;border-radius:10px}
+.financial-faq__answer{background:#102b3a;color:#fff;border-radius:15px;padding:22px;margin:24px 0}.financial-faq__answer *{color:#fff}.financial-faq__answer small{color:#e3c38b}
+@media(max-width:480px){.financial-faq__chips{grid-template-columns:1fr}.financial-faq__form input{flex-basis:100%;width:100%}.financial-faq button{min-height:44px}}
