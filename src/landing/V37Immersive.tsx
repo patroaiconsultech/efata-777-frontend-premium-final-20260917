@@ -352,6 +352,7 @@ export function V37Immersive({ onPrivateAccess }: V37ImmersiveProps) {
               {t("silent")}
             </button>
           </div>
+          <a href="https://patroai-fintech-demonstracao.danielgraebin.chatgpt.site/?v=R07" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>Financial Intelligence</a>
           <small>{t("note")}</small>
         </div>
       ) : null}
