@@ -41,7 +41,7 @@ export default function PublicFinancialFAQ() {
       <article className="financial-faq__answer" aria-live="polite">
         <h2>{answer?.question || "Assistente institucional"}</h2>
         <p>{answer?.answer || (attempted ? FINANCIAL_FALLBACK : "Escolha uma pergunta para iniciar.")}</p>
-        {answer ? <small>Fonte: corpus institucional PatroAI R07 · seção {answer.source}</small> : null}
+        {answer ? <small>Fonte: corpus institucional PatroAI · seção {answer.source}</small> : null}
       </article>
       <p>Prévia de laboratório. Não concede ou aprova crédito, não intermedeia operações, não oferece recomendações de investimento nem possui certificação regulatória. Operações reguladas dependem de enquadramento e instituições habilitadas.</p>
     </main>
